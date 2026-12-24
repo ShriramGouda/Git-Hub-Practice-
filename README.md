@@ -8,3 +8,5 @@ This repository is used to practice Git and GitHub.
 - Issues
 - Commits
 - Merging
+- ## Practice notes
+A pull request proposes changes from one branch to another.
