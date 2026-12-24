@@ -10,3 +10,4 @@ This repository is used to practice Git and GitHub.
 - Merging
 - ## Practice notes
 A pull request proposes changes from one branch to another.
+- Practice merging a pull request without a review.
